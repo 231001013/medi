@@ -1,0 +1,36 @@
+# Dependencies & envs
+node_modules/
+.venv/
+venv/
+.env
+**/.env
+
+# Build / cache
+dist/
+dist-ssr/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+*.local
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local uploads (session files)
+backend/uploads/*
+!backend/uploads/.gitkeep
